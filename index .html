@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مين النبي ده؟</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9eef6;--card:#fff;--ink:#1b2a41;--muted:#5b6b82;--line:#d5dded;--accent:#2f5da8;--onacc:#fff;--star:#d99a00;--band:#1b2a41}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1626;--card:#15233a;--ink:#e8eef7;--muted:#9fb0c8;--line:#27395a;--accent:#7fa6ee;--onacc:#0d1626;--star:#f1b928;--band:#0a1220}}
+:root[data-theme="dark"]{--bg:#0d1626;--card:#15233a;--ink:#e8eef7;--muted:#9fb0c8;--line:#27395a;--accent:#7fa6ee;--onacc:#0d1626;--star:#f1b928;--band:#0a1220}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo","Segoe UI",Tahoma,sans-serif;min-height:100vh;min-height:100dvh;display:flex;justify-content:center;padding:calc(12px + env(safe-area-inset-top,0px)) 10px 190px;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+main{width:100%;max-width:560px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.band{height:84px;background:var(--band)}
+.band svg{width:100%;height:100%;display:block}
+.avatar{width:88px;height:88px;border-radius:50%;border:4px solid var(--card);margin:-44px 16px 0;position:relative;overflow:hidden;background:var(--card)}
+.avatar svg{width:100%;height:100%;display:block}
+.head,.rows{padding:0 16px}
+.head{padding-top:8px}
+h1{margin:0;font-size:28px;font-weight:800;line-height:1.3}
+.sub{margin:2px 0 6px;color:var(--accent);font-weight:600;font-size:16px}
+.rows{padding-bottom:14px}
+.row{display:flex;flex-direction:column;padding:9px 0;border-top:1px solid var(--line);opacity:0;transform:translateX(-14px);transition:opacity .5s,transform .5s}
+.row.on{opacity:1;transform:none}
+.k{color:var(--muted);font-size:14px}
+.v{font-size:18px;font-weight:600;line-height:1.6}
+.blur{filter:blur(9px);user-select:none;display:inline-block;transition:filter .9s}
+.blur.on{filter:none}
+#p2{display:none}
+body.two #p1{display:none}
+body.two #p2{display:block}
+.scene{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0e1a30}
+.scene svg{display:block;width:100%;height:auto}
+.g{opacity:0;transition:opacity 1s,transform 1s}
+.g.on{opacity:1;transform:none}
+#cr{transform:translateY(40px);transition:transform 1s}
+#bar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:560px;padding:10px 14px calc(12px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);z-index:5;display:flex;flex-direction:column;gap:8px}
+#msg{margin:0;font-size:16px;font-weight:600;min-height:0;text-align:center}
+#msg:empty{display:none}
+select{width:100%;min-height:50px;font:inherit;font-size:18px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px 14px;appearance:auto}
+select:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+select[hidden]{display:none}
+button{width:100%;min-height:54px;font:inherit;font-size:19px;font-weight:800;color:var(--onacc);background:var(--accent);border:0;border-radius:14px;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:default}
+.btns{display:flex;gap:10px}
+.btns button{flex:1}
+button.key{background:var(--star);color:#1b2a41}
+.btns.one #guessBtn{display:none}
+button:focus-visible{outline:3px solid var(--star);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.row,.g,.blur{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section id="p1">
+<article class="card" aria-label="بروفايل نبي مجهول">
+  <div class="band" aria-hidden="true"><svg viewBox="0 0 560 84" preserveAspectRatio="xMidYMid slice"><path d="M0 62 Q120 36 240 56 T560 44 V84 H0Z" fill="#2c4468"/><path d="M0 72 Q150 54 300 68 T560 60 V84 H0Z" fill="#3a5683"/></svg></div>
+  <div class="avatar" aria-hidden="true"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#3a5683"/><circle cx="50" cy="40" r="17" fill="#1b2a41"/><path d="M26 98c0-24 12-34 24-34s24 10 24 34z" fill="#1b2a41"/><text id="q" x="50" y="50" text-anchor="middle" font-size="26" font-weight="800" fill="#f1b928">؟</text></svg></div>
+  <div class="head">
+    <h1><span class="blur" id="nm">ميخا النبي</span></h1>
+    <p class="sub" id="sub">نبي مجهول... مين يطلع؟</p>
+  </div>
+  <div class="rows">
+    <div class="row"><span class="k">البلد</span><span class="v">مورشة</span></div>
+    <div class="row"><span class="k">تصنيف النبوة</span><span class="v">من الأنبياء الصغار</span></div>
+    <div class="row"><span class="k">زمن النبوة</span><span class="v">ما بين سبي أشور وسبي بابل</span></div>
+    <div class="row"><span class="k">لقبه</span><span class="v">نبي الفقراء</span></div>
+    <div class="row"><span class="k">معنى اسمه</span><span class="v">«مَن مثل الله؟»</span></div>
+    <div class="row"><span class="k">رقم الأصحاح اللي فيه نبوة ميلاد المسيح</span><span class="v">٥</span></div>
+  </div>
+</article>
+</section>
+<section id="p2" aria-label="صورة تشرح النبوة بدون كلام">
+<div class="scene">
+<svg viewBox="0 0 360 540" role="img" aria-label="قصر كبير وقلعة فخمة عليهم علامة غلط، وبيت صغير عليه سهم ونور، وفي دايرة مكبرة طفل بتاج">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1426"/><stop offset="1" stop-color="#2a4573"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d365" stop-opacity=".05"/><stop offset="1" stop-color="#f6d365" stop-opacity=".6"/></linearGradient>
+  </defs>
+  <rect width="360" height="540" fill="url(#sky)"/>
+  <g id="g1" class="g">
+    <g fill="#5f7599"><rect x="40" y="140" width="100" height="75"/><rect x="15" y="165" width="28" height="50"/><rect x="137" y="165" width="28" height="50"/><path d="M30 140L90 95 150 140z"/><rect x="87" y="70" width="3" height="26"/><path d="M90 70l16 6-16 6z" fill="#f1b928"/>
+    <rect x="210" y="140" width="120" height="75"/><rect x="195" y="110" width="32" height="105"/><rect x="313" y="110" width="32" height="105"/><rect x="195" y="102" width="8" height="8"/><rect x="211" y="102" width="8" height="8"/><rect x="313" y="102" width="8" height="8"/><rect x="329" y="102" width="8" height="8"/><rect x="219" y="132" width="8" height="8"/><rect x="235" y="132" width="8" height="8"/><rect x="251" y="132" width="8" height="8"/><rect x="267" y="132" width="8" height="8"/><rect x="283" y="132" width="8" height="8"/><rect x="299" y="132" width="8" height="8"/></g>
+    <g fill="#9db3d8" opacity=".85"><rect x="52" y="160" width="9" height="16"/><rect x="76" y="160" width="9" height="16"/><rect x="100" y="160" width="9" height="16"/><rect x="124" y="160" width="9" height="16"/><rect x="82" y="188" width="16" height="27"/><rect x="20" y="180" width="7" height="12"/><rect x="150" y="180" width="7" height="12"/>
+    <rect x="207" y="130" width="5" height="16"/><rect x="326" y="130" width="5" height="16"/><rect x="260" y="160" width="20" height="55" fill="#2a4573"/><rect x="232" y="165" width="5" height="16"/><rect x="302" y="165" width="5" height="16"/></g>
+    <path d="M72 62l3-20 9 10 6-16 6 16 9-10 3 20z" fill="#f1b928"/><rect x="72" y="62" width="36" height="6" fill="#d99a00"/><path d="M252 62l3-20 9 10 6-16 6 16 9-10 3 20z" fill="#f1b928"/><rect x="252" y="62" width="36" height="6" fill="#d99a00"/>
+    <text x="90" y="247" text-anchor="middle" font-size="20" font-weight="800" fill="#fff" font-family="Cairo,Tahoma,sans-serif">قصر كبير</text>
+    <text x="270" y="247" text-anchor="middle" font-size="20" font-weight="800" fill="#fff" font-family="Cairo,Tahoma,sans-serif">قلعة فخمة</text>
+  </g>
+  <rect x="0" y="215" width="360" height="12" fill="#14233d"/>
+  <g id="g2" class="g"><path d="M66 34L114 70M114 34L66 70" stroke="#ff5a5a" stroke-width="8" stroke-linecap="round"/><path d="M246 34L294 70M294 34L246 70" stroke="#ff5a5a" stroke-width="8" stroke-linecap="round"/></g>
+  <path d="M0 520Q90 490 180 505T360 495V540H0Z" fill="#14233d"/>
+  <g id="g3" class="g">
+    <path d="M100 262H120L160 495H70Z" fill="url(#beam)"/>
+    <path d="M102 275h16v55h14l-22 34-22-34h14z" fill="#f1b928"/>
+    <path d="M90 495v-22l20-16 20 16v22z" fill="#d9b779"/><path d="M85 475l25-21 25 21" fill="none" stroke="#8a5a2b" stroke-width="5" stroke-linejoin="round"/><rect x="104" y="478" width="12" height="17" fill="#ffd36b"/>
+  </g>
+  <g id="g4" class="g">
+    <path d="M135 470L205 395M135 498L205 488" stroke="#f1b928" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="260" cy="440" r="64" fill="#0f1f3a" stroke="#f1b928" stroke-width="4"/>
+    <path d="M225 458h70l-9 22h-52z" fill="#8a5a2b"/><path d="M233 480l-4 14M287 480l4 14" stroke="#8a5a2b" stroke-width="5"/><ellipse cx="260" cy="456" rx="33" ry="6" fill="#e2b24a"/>
+    <ellipse cx="260" cy="450" rx="17" ry="8" fill="#f4ece0"/><circle cx="260" cy="436" r="10" fill="#e7c9a5"/>
+    <path d="M247 428l3-14 6 7 4-11 4 11 6-7 3 14z" fill="#f1b928"/>
+  </g>
+  <g id="cr"></g>
+</svg>
+</div>
+</section>
+</main>
+<div id="bar"><p id="msg" aria-live="polite"></p><select id="guess" aria-label="اختاري النبي" hidden><option value="">اختاري النبي</option><optgroup label="الأنبياء الكبار"><option value="إشعياء">إشعياء</option><option value="إرميا">إرميا</option><option value="حزقيال">حزقيال</option><option value="دانيال">دانيال</option></optgroup><optgroup label="الأنبياء الصغار"><option value="هوشع">هوشع</option><option value="يوئيل">يوئيل</option><option value="عاموس">عاموس</option><option value="عوبديا">عوبديا</option><option value="يونان">يونان</option><option value="ميخا">ميخا</option><option value="ناحوم">ناحوم</option><option value="حبقوق">حبقوق</option><option value="صفنيا">صفنيا</option><option value="حجي">حجي</option><option value="زكريا">زكريا</option><option value="ملاخي">ملاخي</option></optgroup></select><div class="btns"><button id="guessBtn" type="button" disabled>خمّني</button><button id="next" type="button" class="key">مفتاح</button></div></div>
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.row')),btn=document.getElementById('next'),
+      gb=document.getElementById('guessBtn'),btns=document.querySelector('.btns'),
+      inp=document.getElementById('guess'),msg=document.getElementById('msg'),
+      nm=document.getElementById('nm'),sub=document.getElementById('sub'),q=document.getElementById('q'),
+      g=['g1','g2','g3','g4'].map(function(i){return document.getElementById(i)}),
+      cr=document.getElementById('cr'),step=0,N=rows.length,text='';
+  function guessing(){return step<=N}
+  function norm(t){
+    return t.toLowerCase().replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,'').replace(/النبي/g,'').replace(/^ال/,'');
+  }
+  function isMicah(t){return /ميخا|ميخه|ميكا|micah|micha/.test(norm(t))}
+  function show(){
+    var s=step;
+    document.body.classList.toggle('two',s>N+1);
+    rows.forEach(function(r,i){r.classList.toggle('on',i<s)});
+    var done=s>N;
+    nm.classList.toggle('on',done);q.style.opacity=done?0:1;
+    sub.textContent=done?'نبي الفقراء':'نبي مجهول... مين يطلع؟';
+    var k=s-(N+2);
+    g.forEach(function(e,i){e.classList.toggle('on',i<=k)});
+    cr.style.transform=k>=2?'none':'translateY(40px)';
+    var gs=guessing();
+    inp.hidden=!gs;btns.classList.toggle('one',!gs);
+    msg.textContent=(s<=N+1)?text:'';
+    btn.classList.toggle('key',gs);
+    btn.textContent=gs?(s<N?'مفتاح':'اكشفي الاسم'):s===N+1?'الصورة':s===N+5?'من الأول':'الخطوة التالية';
+    gb.disabled=!inp.value;
+  }
+  function key(){
+    if(guessing()){step++;text='';inp.value=''}
+    else{step=step>=N+5?0:step+1;if(step===0)text=''}
+    show();
+  }
+  function guess(){
+    var v=inp.value;if(!v||!guessing())return;
+    if(isMicah(v)){step=N+1;text='برافو! ✅ ده ميخا النبي'}
+    else text=step<N?'❌ مش «'+v+'»... اختاري مفتاح':'❌ مش «'+v+'»... اضغطي اكشفي الاسم';
+    inp.value='';show();
+  }
+  btn.addEventListener('click',key);
+  gb.addEventListener('click',guess);
+  inp.addEventListener('change',function(){gb.disabled=!inp.value});
+  document.addEventListener('keydown',function(e){
+    if(guessing())return;
+    if(/Arrow|PageDown/.test(e.key)){e.preventDefault();key()}
+  });
+  show();
+})();
+</script>
+</body>
+</html>
